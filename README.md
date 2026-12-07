@@ -59,7 +59,7 @@ The Kronos team does not provide Linux support or troubleshooting. This applies 
 - **Issues caused by this Wine build or its Linux configuration:** Contact us through our Discord.
 - **Issues within the Kronos client itself:** Please wait for the Kronos team to address them in a future client update. Do not send these reports or support requests to the Kronos developers.
 
-**Community Discord:** [YOUR DISCORD INVITE LINK HERE]
+**Community Discord:** https://discord.gg/ypjyjg5mvK
 
 ## Diagnostics
 
