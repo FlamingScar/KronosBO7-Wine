@@ -31,6 +31,8 @@ Hardware and driver combinations may behave differently. Additional testing is w
 
 ## Quick Start
 
+To obtain Kronos download the Kronos Launcher from the Kronos discord: https://discord.gg/kronosmod
+
 1. Extract the archive.
 2. Open a terminal in the extracted directory.
 3. Run:
