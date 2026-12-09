@@ -33,6 +33,8 @@ Hardware and driver combinations may behave differently. Additional testing is w
 
 To obtain Kronos download the Kronos Launcher from the Kronos discord: https://discord.gg/kronosmod
 
+Below is the instructions to use the Wine build to run Kronos
+
 1. Extract the archive.
 2. Open a terminal in the extracted directory.
 3. Run:
