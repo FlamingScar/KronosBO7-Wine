@@ -19,11 +19,11 @@ The package includes a patched Wine build, DXVK, VKD3D-Proton, DXVK-NVAPI, and s
 
 Tested environments include:
 
-- Fedora Linux / Bazzite
+- Fedora, CachyOS, SteamOS
 - Linux 6.x–7.x
 - AMD Radeon GPUs using Mesa RADV
 - NVIDIA RTX 4000-series GPUs
-- Vulkan 1.3+
+- Steam Deck
 
 The documented DLSS and Frame Generation testing was performed on an NVIDIA RTX 4080 SUPER with driver 620.73.04 and a Ryzen 5 5600X.
 
